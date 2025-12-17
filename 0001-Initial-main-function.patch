@@ -1,0 +1,32 @@
+From 07c67f62cad668f61c0357498c72b58417dc33a2 Mon Sep 17 00:00:00 2001
+From: yhd <oieili88@gmail.com>
+Date: Wed, 17 Dec 2025 14:38:16 +0900
+Subject: [PATCH] Initial main function
+
+Signed-off-by: yhd <oieili88@gmail.com>
+---
+ README.md | 1 +
+ main.c    | 4 ++++
+ 2 files changed, 5 insertions(+)
+ create mode 100644 main.c
+
+diff --git a/README.md b/README.md
+index 8622f3f..9efc4fe 100644
+--- a/README.md
++++ b/README.md
+@@ -1 +1,2 @@
+ #lab1
++#Add main.c
+diff --git a/main.c b/main.c
+new file mode 100644
+index 0000000..31dbf45
+--- /dev/null
++++ b/main.c
+@@ -0,0 +1,4 @@
++int main(void)
++{
++	return 0;
++}
+-- 
+2.34.1
+
